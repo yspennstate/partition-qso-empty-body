@@ -1,5 +1,7 @@
 # Partition quadratic stochastic operators converge to the empty body
 
+Zenodo: [doi:10.5281/zenodo.24069914](https://doi.org/10.5281/zenodo.24069914) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (LaTeX source `paper/main.tex`).
